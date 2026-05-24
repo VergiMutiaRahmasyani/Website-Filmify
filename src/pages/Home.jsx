@@ -15,7 +15,7 @@ export default function Home() {
           <div className="hero-orb hero-orb2" />
         </div>
         <div className="hero-content">
-          <p className="hero-eyebrow">🎌 Selamat Datang di</p>
+          <p className="hero-eyebrow"> Selamat Datang di</p>
           <h1 className="hero-title">
             <span className="hero-title-red">FILM</span>IFY
           </h1>
